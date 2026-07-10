@@ -12,10 +12,92 @@ h1{
 p{
     color: #555;
 }
+.cards{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
 .card{
     background: white;
-    width: 250px;
+    width: 220px;
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.btn{
+    background: #1f4e79;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover{
+    background: #163b5c;
+}
+.dashboard{
+    display:flex;
+    gap:25px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+.panel{
+    background:white;
+    width:500px;
+    height:300px;
+    border-radius:10px;
+    padding:20px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+.panel{
+    line-height: 1.8;
+}
+
+.map-box{
+    margin-top:20px;
+    font-size:18px;
+}
+.bar{
+    width:40px;
+    display:inline-block;
+    margin:10px;
+    border-radius:8px;
+}
+
+.red{
+    height:120px;
+    background:#ff4d4d;
+}
+
+.orange{
+    height:90px;
+    background:orange;
+}
+
+.blue{
+    height:150px;
+    background:#3498db;
+}
+
+.green{
+    height:70px;
+    background:#2ecc71;
 }

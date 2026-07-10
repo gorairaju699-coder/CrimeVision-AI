@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,15 +8,101 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-</body>
-    <h1>CrimeVision AI</h1>
-    <p>AI-Driven Crime Analytics & Visualization Platform</p>
-<div class="card">
-    <h2>Total Crimes</h2>
-    <h3>1,245</h3>
+<body>
+<div class="header">
+    <div>
+        <h1>CrimeVision AI</h1>
+        <p>AI-Driven Crime Analytics & Visualization Platform</p>
+    </div>
+
+    <button class="btn">
+        Generate Report
+    </button>
 </div>
 
-<script src="script.js"></script>
+<div class="cards">
+
+    <!-- Total Crimes -->
+    <div class="card">
+        <h2>Total Crimes</h2>
+        <h3>1,245</h3>
+    </div>
+
+    <!-- Active FIRs -->
+    <div class="card">
+        <h2>Active FIRs</h2>
+        <h3>432</h3>
+    </div>
+
+    <!-- High Risk Areas -->
+    <div class="card">
+        <h2>High Risk Areas</h2>
+        <h3>18</h3>
+    </div>
+
+    <!-- Crime Alerts -->
+    <div class="card">
+        <h2>Crime Alerts</h2>
+        <h3>27</h3>
+    </div>
+
+</div>
+<div class="dashboard">
+
+    <div class="panel">
+        <h2>🗺 Crime Hotspot Map</h2>
+        <div class="map-box">
+    📍 Bangalore - High Risk <br><br>
+    📍 Mysore - Medium Risk <br><br>
+    📍 Hubli - Low Risk <br><br>
+
+    <hr>
+
+    🔴 High Risk Zone
+    🟡 Medium Risk Zone
+    🟢 Low Risk Zone
+</div>
+    </div>
+
+    <div class="panel">
+        <h2>🤖 AI Risk Prediction</h2>
+        <h3>Prediction</h3>
+
+<p>Risk Level : <b style="color:red;">HIGH</b></p>
+
+<p>Confidence : <b>91%</b></p>
+
+<p>Reason :</p>
+
+<ul>
+    <li>Night theft cases increased</li>
+    <li>Repeat offenders detected</li>
+    <li>Festival crowd expected</li>
+</ul>
+
+<p><b>Recommendation :</b></p>
+
+<ul>
+    <li>Increase night patrol</li>
+    <li>Deploy extra police units</li>
+</ul>
+    </div>
+    <div class="panel">
+    <h2>📈 Crime Trend Analysis</h2>
+
+    <div class="bar red"></div>
+    <div class="bar orange"></div>
+    <div class="bar blue"></div>
+    <div class="bar green"></div>
+
+    <p>Jan&nbsp;&nbsp;&nbsp;Feb&nbsp;&nbsp;&nbsp;Mar&nbsp;&nbsp;&nbsp;Apr</p>
+</div>
+
+</div>
+
+    <script src="script.js"></script>
+    
+</body>
+
 </html>
