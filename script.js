@@ -1,27 +1,4 @@
-const button = document.querySelector(".search-btn");
 
-button.addEventListener("click", function () {
-
-    const input = document.querySelector("input").value;
-
-    if(input === "104430006202600001"){
-
-        alert(
-`FIR Found
-
-Crime : Robbery
-Status : Under Investigation
-Police Station : Bangalore Central
-Officer : Ravi Kumar`
-        );
-
-    }else{
-
-        alert("FIR Not Found");
-
-    }
-
-})
 const ctx = document.getElementById("crimeChart");
 
 new Chart(ctx, {
@@ -49,4 +26,19 @@ new Chart(ctx, {
             }
         }
     }
-});
+})
+const dashboardBtn = document.getElementById("dashboardBtn");
+const firBtn = document.getElementById("firBtn");
+
+const dashboardPage = document.getElementById("dashboardPage");
+const firPage = document.getElementById("firPage");
+
+dashboardBtn.onclick = () => {
+    dashboardPage.style.display = "block";
+    firPage.style.display = "none";
+};
+
+firBtn.onclick = () => {
+    dashboardPage.style.display = "none";
+    firPage.style.display = "block";
+};

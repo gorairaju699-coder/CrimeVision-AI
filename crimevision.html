@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrimeVision AI</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+</head>
+
+<body>
+    <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>🚔 CrimeVision AI</h2>
+
+        <ul>
+
+            <li id="dashboardBtn">🏠 Dashboard</li>
+
+            <li id="firBtn">📝 New FIR</li>
+
+            <li id="investigationBtn">🕵 Investigation</li>
+
+            <li id="offenderBtn">👤 Offenders</li>
+
+            <li id="mapBtn">📍 Crime Map</li>
+
+            <li id="aiBtn">🧠 AI Intelligence</li>
+
+            <li id="reportBtn">📊 Reports</li>
+
+            <li id="settingsBtn">⚙ Settings</li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Area -->
+    <main class="content">
+        <header class="topbar">
+    <h1>CrimeVision AI</h1>
+    <button>Generate Report</button>
+</header>
+
+<div id="pageContainer">
+
+    <!-- Dashboard -->
+    <div id="dashboardPage">
+
+        <h2>🏠 Dashboard</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total FIRs</h3>
+                <p id="totalFir">0</p>
+            </div>
+
+            <div class="card">
+                <h3>High Risk Areas</h3>
+                <p id="riskArea">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Repeat Offenders</h3>
+                <p id="repeatOffender">0</p>
+            </div>
+
+            <div class="card">
+                <h3>AI Alerts</h3>
+                <p id="alerts">0</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FIR Page -->
+    <div id="firPage" style="display:none;">
+
+        <h2>📝 Register New FIR</h2>
+
+        <div class="fir-form">
+
+            <div class="form-row">
+
+                <div class="input-box">
+                    <label>FIR Number</label>
+                    <input type="text" placeholder="Enter FIR Number">
+                </div>
+
+                <div class="input-box">
+                    <label>Date</label>
+                    <input type="date">
+                    <div class="form-row">
+
+                <div class="input-box">
+                <div class="input-box">
+                <label>Mobile Number</label>
+                <input type="text" placeholder="Enter Mobile Number">
+                <div class="form-row">
+
+    <div class="input-box">
+        <label>District</label>
+        <select>
+            <option>Select District</option>
+            <option>Bangalore Urban</option>
+            <option>Mysore</option>
+            <option>Hubli</option>
+            <option>Mangalore</option>
+        </select>
+    </div>
+
+    <div class="input-box">
+        <label>Police Station</label>
+        <input type="text" placeholder="Enter Police Station">
+    </div>
+
+</div>
+                </div>
+
+                </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+    <h2>🏠 Dashboard</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total FIRs</h3>
+            <p id="totalFir">0</p>
+        </div>
+
+        <div class="card">
+            <h3>High Risk Areas</h3>
+            <p id="riskArea">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Repeat Offenders</h3>
+            <p id="repeatOffender">0</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Alerts</h3>
+            <p id="alerts">0</p>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+    </main>
+
+</div>
+<script src="script.js"></script>
+</body>
+
+</html>
