@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "targets": [
+      "analyzeCrimeAI"
+    ],
+    "ignore": [],
+    "source": "functions"
+  }
+}
