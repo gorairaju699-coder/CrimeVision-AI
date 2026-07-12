@@ -1,0 +1,335 @@
+[debug] [2026-07-12T12:34:54.011Z] : 
+[debug] [2026-07-12T12:34:54.012Z] : ----------------------------------------------------------------------
+[debug] [2026-07-12T12:34:54.012Z] : Command:      C:\Program Files\nodejs\node.exe C:\Users\RAJU GORAI\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\bin\catalyst.js serve
+[debug] [2026-07-12T12:34:54.012Z] : CLI Version:  1.26.2
+[debug] [2026-07-12T12:34:54.013Z] : Platform:     win32
+[debug] [2026-07-12T12:34:54.013Z] : Node Version: v24.18.0
+[debug] [2026-07-12T12:34:54.013Z] : Time:         Sun Jul 12 2026 18:04:54 GMT+0530 (India Standard Time)
+[debug] [2026-07-12T12:34:54.013Z] : ----------------------------------------------------------------------
+[debug] [2026-07-12T12:34:54.013Z] : 
+[debug] [2026-07-12T12:34:54.400Z] : > authorizing via signed-in user option
+[debug] [2026-07-12T12:34:54.400Z] : > command requires scopes: ["ZohoCatalyst.projects.ALL","ZohoCatalyst.apigateway.apis.READ","ZohoCatalyst.apigateway.READ","ZohoCatalyst.segments.ALL","ZohoCatalyst.cache.READ","ZohoCatalyst.cache.CREATE","ZohoCatalyst.cache.DELETE","ZohoCatalyst.projects.ALL","ZohoCatalyst.cron.ALL","ZohoCatalyst.zcql.CREATE","ZohoCatalyst.projects.users.READ","ZohoCatalyst.projects.users.CREATE","ZohoCatalyst.projects.users.DELETE","ZohoCatalyst.projects.users.UPDATE","ZohoCatalyst.authentication.CREATE","ZohoCatalyst.email.CREATE","ZohoCatalyst.tables.ALL","ZohoCatalyst.tables.rows.ALL","ZohoCatalyst.tables.columns.ALL","ZohoCatalyst.tables.bulk.CREATE","ZohoCatalyst.tables.bulk.READ","ZohoCatalyst.folders.ALL","ZohoCatalyst.files.CREATE","ZohoCatalyst.files.READ","ZohoCatalyst.files.DELETE","ZohoCatalyst.functions.ALL","ZohoCatalyst.functions.EXECUTE","ZohoCatalyst.eventlistners.ALL","ZohoCatalyst.eventlisteners.produce","ZohoCatalyst.security.rules.Read","ZohoCatalyst.security.rules.Update","ZohoCatalyst.notifications.mobile","ZohoCatalyst.notifications.web","ZohoCatalyst.search.READ","ZohoCatalyst.mlkit.READ","QuickML.deployment.READ","ZohoCatalyst.pdfshot.execute","ZohoCatalyst.grid.READ","ZohoCatalyst.grid.terminate","ZohoCatalyst.circuits.execution.DELETE","ZohoCatalyst.circuits.execution.READ","ZohoCatalyst.circuits.execute","ZohoCatalyst.appsail.Read","ZohoCatalyst.jobpool.READ","ZohoCatalyst.job.ALL","ZohoCatalyst.nosql.READ","ZohoCatalyst.nosql.rows.ALL"]
+[debug] [2026-07-12T12:34:54.408Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001 
+
+[debug] [2026-07-12T12:34:54.662Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:35:00 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:34:54.668Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001/environment 
+
+[debug] [2026-07-12T12:34:54.736Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:35:00 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:34:54.794Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/get-details 
+Query params: {"feature_name":"runtime"}
+
+[debug] [2026-07-12T12:34:54.856Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:35:00 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:34:54.860Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001/function 
+Query params: {"type":"basicio,event,cron,applogic,integration,browser_logic,job"}
+
+[debug] [2026-07-12T12:34:54.929Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:35:00 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:34:54.932Z] : unknown eol undefined hence skipping check
+[debug] [2026-07-12T12:34:54.933Z] : unknown eol undefined hence skipping check
+[debug] [2026-07-12T12:34:54.942Z] : Node binary for stack node24 is at C:\Program Files\nodejs\node.exe
+[debug] [2026-07-12T12:34:55.242Z] : http port : '4200' is not available. Hence port '4201' will be used instead.
+[debug] [2026-07-12T12:34:55.437Z] : No API Gateway configuration found. Skipping API Gateway rules
+[info] [2026-07-12T12:34:55.442Z] : 
+[info] [2026-07-12T12:34:55.442Z] :  >>>>>>>>>>>>>> Basic I/O <<<<<<<<<<<<< 
+[info] [2026-07-12T12:34:55.443Z] : i analyzeCrimeAI          : http://localhost:3000/server/analyzeCrimeAI/execute
+[info] [2026-07-12T12:34:55.443Z] : i crime_vision_ai_function: http://localhost:3000/server/crime_vision_ai_function/execute
+[info] [2026-07-12T12:34:55.444Z] : 
+[info] [2026-07-12T12:34:55.444Z] : 
+[info] [2026-07-12T12:34:55.444Z] :  >>>>>>>>>>>>> Web Client <<<<<<<<<<<<
+[info] [2026-07-12T12:34:55.444Z] : i client[CrimeVisionAI]: http://localhost:3000/app/
+[info] [2026-07-12T12:34:55.444Z] : 
+[info] [2026-07-12T12:34:56.099Z] : [1783859696098]  "GET"  "/"
+[info] [2026-07-12T12:34:56.114Z] : [1783859696114]  "GET"  "/app/"
+[info] [2026-07-12T12:34:56.136Z] : [1783859696136]  "GET"  "/app/style.css"
+[error] [2026-07-12T12:34:56.146Z] : × [404 - Resource not found]: /style.css
+[info] [2026-07-12T12:34:56.147Z] : 
+[debug] [2026-07-12T12:34:56.147Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\style.css'
+[info] [2026-07-12T12:34:56.341Z] : [1783859696340]  "GET"  "/app/script.js"
+[error] [2026-07-12T12:34:56.348Z] : × [404 - Resource not found]: /script.js
+[info] [2026-07-12T12:34:56.349Z] : 
+[debug] [2026-07-12T12:34:56.349Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\script.js'
+[info] [2026-07-12T12:34:56.439Z] : [1783859696439]  "GET"  "/app/.catalyst%5Creload-script.js"
+[info] [2026-07-12T12:35:37.346Z] : Change(s) is detected in main.css of the Web-Client.
+[info] [2026-07-12T12:35:37.362Z] : [1783859737362]  "GET"  "/app/"
+[info] [2026-07-12T12:35:37.674Z] : [1783859737673]  "GET"  "/app/style.css"
+[error] [2026-07-12T12:35:37.680Z] : × [404 - Resource not found]: /style.css
+[info] [2026-07-12T12:35:37.680Z] : 
+[debug] [2026-07-12T12:35:37.681Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\style.css'
+[info] [2026-07-12T12:35:37.694Z] : [1783859737693]  "GET"  "/app/.catalyst%5Creload-script.js"
+[info] [2026-07-12T12:35:37.696Z] : [1783859737696]  "GET"  "/app/script.js"
+[error] [2026-07-12T12:35:37.700Z] : × [404 - Resource not found]: /script.js
+[info] [2026-07-12T12:35:37.701Z] : 
+[debug] [2026-07-12T12:35:37.701Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\script.js'
+[info] [2026-07-12T12:35:48.499Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2026-07-12T12:35:48.807Z] : [1783859748806]  "GET"  "/app/"
+[info] [2026-07-12T12:35:48.821Z] : [1783859748820]  "GET"  "/app/.catalyst%5Creload-script.js"
+[info] [2026-07-12T12:35:49.068Z] : [1783859749067]  "GET"  "/app/style.css"
+[error] [2026-07-12T12:35:49.070Z] : × [404 - Resource not found]: /style.css
+[info] [2026-07-12T12:35:49.071Z] : 
+[debug] [2026-07-12T12:35:49.071Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\style.css'
+[info] [2026-07-12T12:35:49.130Z] : [1783859749130]  "GET"  "/app/script.js"
+[error] [2026-07-12T12:35:49.132Z] : × [404 - Resource not found]: /script.js
+[info] [2026-07-12T12:35:49.132Z] : 
+[debug] [2026-07-12T12:35:49.133Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\script.js'
+[info] [2026-07-12T12:36:10.442Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2026-07-12T12:36:10.753Z] : [1783859770752]  "GET"  "/app/"
+[info] [2026-07-12T12:36:10.772Z] : [1783859770772]  "GET"  "/app/.catalyst%5Creload-script.js"
+[info] [2026-07-12T12:36:11.025Z] : [1783859771025]  "GET"  "/app/style.css"
+[error] [2026-07-12T12:36:11.029Z] : × [404 - Resource not found]: /style.css
+[info] [2026-07-12T12:36:11.029Z] : 
+[debug] [2026-07-12T12:36:11.029Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\style.css'
+[info] [2026-07-12T12:36:11.087Z] : [1783859771087]  "GET"  "/app/script.js"
+[error] [2026-07-12T12:36:11.090Z] : × [404 - Resource not found]: /script.js
+[info] [2026-07-12T12:36:11.090Z] : 
+[debug] [2026-07-12T12:36:11.090Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\script.js'
+[info] [2026-07-12T12:36:14.722Z] : Change(s) is detected in main.js of the Web-Client.
+[info] [2026-07-12T12:36:15.037Z] : [1783859775037]  "GET"  "/app/"
+[info] [2026-07-12T12:36:15.050Z] : [1783859775049]  "GET"  "/app/.catalyst%5Creload-script.js"
+[info] [2026-07-12T12:36:15.292Z] : [1783859775292]  "GET"  "/app/style.css"
+[error] [2026-07-12T12:36:15.294Z] : × [404 - Resource not found]: /style.css
+[info] [2026-07-12T12:36:15.294Z] : 
+[debug] [2026-07-12T12:36:15.294Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\style.css'
+[info] [2026-07-12T12:36:15.355Z] : [1783859775355]  "GET"  "/app/script.js"
+[error] [2026-07-12T12:36:15.359Z] : × [404 - Resource not found]: /script.js
+[info] [2026-07-12T12:36:15.359Z] : 
+[debug] [2026-07-12T12:36:15.359Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\script.js'
+[debug] [2026-07-12T12:37:31.779Z] : 
+[debug] [2026-07-12T12:37:31.780Z] : ----------------------------------------------------------------------
+[debug] [2026-07-12T12:37:31.780Z] : Command:      C:\Program Files\nodejs\node.exe C:\Users\RAJU GORAI\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\bin\catalyst.js serve
+[debug] [2026-07-12T12:37:31.780Z] : CLI Version:  1.26.2
+[debug] [2026-07-12T12:37:31.780Z] : Platform:     win32
+[debug] [2026-07-12T12:37:31.780Z] : Node Version: v24.18.0
+[debug] [2026-07-12T12:37:31.781Z] : Time:         Sun Jul 12 2026 18:07:31 GMT+0530 (India Standard Time)
+[debug] [2026-07-12T12:37:31.781Z] : ----------------------------------------------------------------------
+[debug] [2026-07-12T12:37:31.781Z] : 
+[debug] [2026-07-12T12:37:32.189Z] : > authorizing via signed-in user option
+[debug] [2026-07-12T12:37:32.189Z] : > command requires scopes: ["ZohoCatalyst.projects.ALL","ZohoCatalyst.apigateway.apis.READ","ZohoCatalyst.apigateway.READ","ZohoCatalyst.segments.ALL","ZohoCatalyst.cache.READ","ZohoCatalyst.cache.CREATE","ZohoCatalyst.cache.DELETE","ZohoCatalyst.projects.ALL","ZohoCatalyst.cron.ALL","ZohoCatalyst.zcql.CREATE","ZohoCatalyst.projects.users.READ","ZohoCatalyst.projects.users.CREATE","ZohoCatalyst.projects.users.DELETE","ZohoCatalyst.projects.users.UPDATE","ZohoCatalyst.authentication.CREATE","ZohoCatalyst.email.CREATE","ZohoCatalyst.tables.ALL","ZohoCatalyst.tables.rows.ALL","ZohoCatalyst.tables.columns.ALL","ZohoCatalyst.tables.bulk.CREATE","ZohoCatalyst.tables.bulk.READ","ZohoCatalyst.folders.ALL","ZohoCatalyst.files.CREATE","ZohoCatalyst.files.READ","ZohoCatalyst.files.DELETE","ZohoCatalyst.functions.ALL","ZohoCatalyst.functions.EXECUTE","ZohoCatalyst.eventlistners.ALL","ZohoCatalyst.eventlisteners.produce","ZohoCatalyst.security.rules.Read","ZohoCatalyst.security.rules.Update","ZohoCatalyst.notifications.mobile","ZohoCatalyst.notifications.web","ZohoCatalyst.search.READ","ZohoCatalyst.mlkit.READ","QuickML.deployment.READ","ZohoCatalyst.pdfshot.execute","ZohoCatalyst.grid.READ","ZohoCatalyst.grid.terminate","ZohoCatalyst.circuits.execution.DELETE","ZohoCatalyst.circuits.execution.READ","ZohoCatalyst.circuits.execute","ZohoCatalyst.appsail.Read","ZohoCatalyst.jobpool.READ","ZohoCatalyst.job.ALL","ZohoCatalyst.nosql.READ","ZohoCatalyst.nosql.rows.ALL"]
+[debug] [2026-07-12T12:37:32.201Z] : > refreshing access token <
+[debug] [2026-07-12T12:37:32.202Z] : >>>> HTTP REQUEST : POST https://accounts.zoho.in/oauth/v2/token 
+<request body omitted>
+
+[debug] [2026-07-12T12:37:32.452Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:37:37 GMT","content-type":"application/json;charset=UTF-8","content-length":"2523","connection":"keep-alive","cache-control":"no-store","x-content-type-options":"nosniff","pragma":"no-cache","x-frame-options":"SAMEORIGIN","vary":"accept-encoding","content-language":"en-US","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:37:32.465Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001 
+
+[debug] [2026-07-12T12:37:33.865Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:37:39 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:37:33.867Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001/environment 
+
+[debug] [2026-07-12T12:37:33.933Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:37:39 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:37:33.994Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/get-details 
+Query params: {"feature_name":"runtime"}
+
+[debug] [2026-07-12T12:37:34.057Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:37:39 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:37:34.062Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001/function 
+Query params: {"type":"basicio,event,cron,applogic,integration,browser_logic,job"}
+
+[debug] [2026-07-12T12:37:34.124Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:37:39 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:37:34.128Z] : unknown eol undefined hence skipping check
+[debug] [2026-07-12T12:37:34.128Z] : unknown eol undefined hence skipping check
+[debug] [2026-07-12T12:37:34.134Z] : Node binary for stack node24 is at C:\Program Files\nodejs\node.exe
+[debug] [2026-07-12T12:37:34.393Z] : http port : '4200' is not available. Hence port '4201' will be used instead.
+[debug] [2026-07-12T12:37:34.591Z] : No API Gateway configuration found. Skipping API Gateway rules
+[info] [2026-07-12T12:37:34.594Z] : 
+[info] [2026-07-12T12:37:34.595Z] :  >>>>>>>>>>>>>> Basic I/O <<<<<<<<<<<<< 
+[info] [2026-07-12T12:37:34.595Z] : i analyzeCrimeAI          : http://localhost:3000/server/analyzeCrimeAI/execute
+[info] [2026-07-12T12:37:34.596Z] : i crime_vision_ai_function: http://localhost:3000/server/crime_vision_ai_function/execute
+[info] [2026-07-12T12:37:34.596Z] : 
+[info] [2026-07-12T12:37:34.596Z] : 
+[info] [2026-07-12T12:37:34.596Z] :  >>>>>>>>>>>>> Web Client <<<<<<<<<<<<
+[info] [2026-07-12T12:37:34.596Z] : i client[CrimeVisionAI]: http://localhost:3000/app/
+[info] [2026-07-12T12:37:34.596Z] : 
+[info] [2026-07-12T12:37:35.263Z] : [1783859855262]  "GET"  "/"
+[info] [2026-07-12T12:37:35.275Z] : [1783859855274]  "GET"  "/app/"
+[info] [2026-07-12T12:37:35.312Z] : [1783859855311]  "GET"  "/app/.catalyst%5Creload-script.js"
+[info] [2026-07-12T12:37:35.506Z] : [1783859855505]  "GET"  "/app/style.css"
+[error] [2026-07-12T12:37:35.512Z] : × [404 - Resource not found]: /style.css
+[info] [2026-07-12T12:37:35.513Z] : 
+[debug] [2026-07-12T12:37:35.513Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\style.css'
+[info] [2026-07-12T12:37:35.619Z] : [1783859855618]  "GET"  "/app/script.js"
+[error] [2026-07-12T12:37:35.624Z] : × [404 - Resource not found]: /script.js
+[info] [2026-07-12T12:37:35.624Z] : 
+[debug] [2026-07-12T12:37:35.624Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\script.js'
+[info] [2026-07-12T12:40:02.977Z] : [1783860002976]  "GET"  "/app/style.css"
+[error] [2026-07-12T12:40:02.988Z] : × [404 - Resource not found]: /style.css
+[info] [2026-07-12T12:40:02.988Z] : 
+[debug] [2026-07-12T12:40:02.989Z] : Error: ENOENT: no such file or directory, stat 'C:\Projects\CrimeVision-AI\client\style.css'
+[info] [2026-07-12T12:40:02.996Z] : [1783860002995]  "GET"  "/.well-known/appspecific/com.chrome.devtools.json"
+[info] [2026-07-12T12:44:46.774Z] : Deletion of file(s) is detected in index.html of the Web-Client.
+[info] [2026-07-12T12:44:47.091Z] : [1783860287090]  "GET"  "/app/"
+[error] [2026-07-12T12:44:47.096Z] : × Error when serving the web-client: Unable to read the html file
+[info] [2026-07-12T12:44:47.096Z] : Please exit the command to get more info
+[debug] [2026-07-12T12:44:47.100Z] : Function serve error:  CatalystError: Unable to read the html file
+    at C:\Users\RAJU GORAI\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\serve\server\lib\web_client\server.js:137:49
+    at Generator.next (<anonymous>)
+    at fulfilled (C:\Users\RAJU GORAI\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\serve\server\lib\web_client\server.js:5:58) {
+  status: 500,
+  exit: 1,
+  original: undefined,
+  context: undefined,
+  errorId: 'WEB-CLIENT-SERVER-1',
+  arg: [ '\x1B[31m\x1B[3mindex.html\x1B[23m\x1B[39m' ],
+  skipHelp: false,
+  filePath: 'C:\\Users\\RAJU GORAI\\AppData\\Roaming\\npm\\node_modules\\zcatalyst-cli\\lib\\docs\\serve\\server\\lib\\web_client\\server'
+}
+[debug] [2026-07-12T12:44:47.101Z] : client server closed
+[debug] [2026-07-12T12:47:46.891Z] : 
+[debug] [2026-07-12T12:47:46.892Z] : ----------------------------------------------------------------------
+[debug] [2026-07-12T12:47:46.893Z] : Command:      C:\Program Files\nodejs\node.exe C:\Users\RAJU GORAI\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\bin\catalyst.js serve
+[debug] [2026-07-12T12:47:46.893Z] : CLI Version:  1.26.2
+[debug] [2026-07-12T12:47:46.893Z] : Platform:     win32
+[debug] [2026-07-12T12:47:46.893Z] : Node Version: v24.18.0
+[debug] [2026-07-12T12:47:46.893Z] : Time:         Sun Jul 12 2026 18:17:46 GMT+0530 (India Standard Time)
+[debug] [2026-07-12T12:47:46.893Z] : ----------------------------------------------------------------------
+[debug] [2026-07-12T12:47:46.893Z] : 
+[debug] [2026-07-12T12:47:47.289Z] : > authorizing via signed-in user option
+[debug] [2026-07-12T12:47:47.289Z] : > command requires scopes: ["ZohoCatalyst.projects.ALL","ZohoCatalyst.apigateway.apis.READ","ZohoCatalyst.apigateway.READ","ZohoCatalyst.segments.ALL","ZohoCatalyst.cache.READ","ZohoCatalyst.cache.CREATE","ZohoCatalyst.cache.DELETE","ZohoCatalyst.projects.ALL","ZohoCatalyst.cron.ALL","ZohoCatalyst.zcql.CREATE","ZohoCatalyst.projects.users.READ","ZohoCatalyst.projects.users.CREATE","ZohoCatalyst.projects.users.DELETE","ZohoCatalyst.projects.users.UPDATE","ZohoCatalyst.authentication.CREATE","ZohoCatalyst.email.CREATE","ZohoCatalyst.tables.ALL","ZohoCatalyst.tables.rows.ALL","ZohoCatalyst.tables.columns.ALL","ZohoCatalyst.tables.bulk.CREATE","ZohoCatalyst.tables.bulk.READ","ZohoCatalyst.folders.ALL","ZohoCatalyst.files.CREATE","ZohoCatalyst.files.READ","ZohoCatalyst.files.DELETE","ZohoCatalyst.functions.ALL","ZohoCatalyst.functions.EXECUTE","ZohoCatalyst.eventlistners.ALL","ZohoCatalyst.eventlisteners.produce","ZohoCatalyst.security.rules.Read","ZohoCatalyst.security.rules.Update","ZohoCatalyst.notifications.mobile","ZohoCatalyst.notifications.web","ZohoCatalyst.search.READ","ZohoCatalyst.mlkit.READ","QuickML.deployment.READ","ZohoCatalyst.pdfshot.execute","ZohoCatalyst.grid.READ","ZohoCatalyst.grid.terminate","ZohoCatalyst.circuits.execution.DELETE","ZohoCatalyst.circuits.execution.READ","ZohoCatalyst.circuits.execute","ZohoCatalyst.appsail.Read","ZohoCatalyst.jobpool.READ","ZohoCatalyst.job.ALL","ZohoCatalyst.nosql.READ","ZohoCatalyst.nosql.rows.ALL"]
+[debug] [2026-07-12T12:47:47.296Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001 
+
+[debug] [2026-07-12T12:47:48.602Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:47:54 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:47:48.608Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001/environment 
+
+[debug] [2026-07-12T12:47:48.675Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:47:54 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:47:48.735Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/get-details 
+Query params: {"feature_name":"runtime"}
+
+[debug] [2026-07-12T12:47:48.795Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:47:54 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:47:48.800Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001/function 
+Query params: {"type":"basicio,event,cron,applogic,integration,browser_logic,job"}
+
+[debug] [2026-07-12T12:47:49.174Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:47:54 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:47:49.179Z] : unknown eol undefined hence skipping check
+[debug] [2026-07-12T12:47:49.179Z] : unknown eol undefined hence skipping check
+[debug] [2026-07-12T12:47:49.188Z] : Node binary for stack node24 is at C:\Program Files\nodejs\node.exe
+[debug] [2026-07-12T12:47:49.457Z] : http port : '4200' is not available. Hence port '4201' will be used instead.
+[debug] [2026-07-12T12:47:49.663Z] : No API Gateway configuration found. Skipping API Gateway rules
+[info] [2026-07-12T12:47:49.667Z] : 
+[info] [2026-07-12T12:47:49.667Z] :  >>>>>>>>>>>>>> Basic I/O <<<<<<<<<<<<< 
+[info] [2026-07-12T12:47:49.668Z] : i analyzeCrimeAI          : http://localhost:3000/server/analyzeCrimeAI/execute
+[info] [2026-07-12T12:47:49.668Z] : i crime_vision_ai_function: http://localhost:3000/server/crime_vision_ai_function/execute
+[info] [2026-07-12T12:47:49.669Z] : 
+[info] [2026-07-12T12:47:49.669Z] : 
+[info] [2026-07-12T12:47:49.669Z] :  >>>>>>>>>>>>> Web Client <<<<<<<<<<<<
+[info] [2026-07-12T12:47:49.670Z] : i client[CrimeVisionAI]: http://localhost:3000/app/
+[info] [2026-07-12T12:47:49.670Z] : 
+[info] [2026-07-12T12:47:50.336Z] : [1783860470336]  "GET"  "/"
+[info] [2026-07-12T12:47:50.350Z] : [1783860470349]  "GET"  "/app/"
+[info] [2026-07-12T12:47:50.388Z] : [1783860470388]  "GET"  "/app/style.css"
+[info] [2026-07-12T12:47:50.576Z] : [1783860470576]  "GET"  "/app/.catalyst%5Creload-script.js"
+[info] [2026-07-12T12:47:50.694Z] : [1783860470693]  "GET"  "/app/script.js"
+[info] [2026-07-12T12:47:50.708Z] : [1783860470707]  "GET"  "/app/components/sidebar.html"
+[info] [2026-07-12T12:47:51.014Z] : [1783860471013]  "GET"  "/app/components/topbar.html"
+[info] [2026-07-12T12:47:51.017Z] : [1783860471016]  "GET"  "/app/pages/dashboard.html"
+[info] [2026-07-12T12:48:53.937Z] : [1783860533936]  "GET"  "/app/pages/fir.html"
+[info] [2026-07-12T12:48:57.312Z] : [1783860537311]  "GET"  "/app/pages/investigation.html"
+[error] [2026-07-12T12:48:57.326Z] : × Error when serving the web-client: Unable to read the html file
+[info] [2026-07-12T12:48:57.326Z] : Please exit the command to get more info
+[debug] [2026-07-12T12:48:57.331Z] : Function serve error:  CatalystError: Unable to read the html file
+    at C:\Users\RAJU GORAI\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\serve\server\lib\web_client\server.js:137:49
+    at Generator.next (<anonymous>)
+    at fulfilled (C:\Users\RAJU GORAI\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\serve\server\lib\web_client\server.js:5:58) {
+  status: 500,
+  exit: 1,
+  original: undefined,
+  context: undefined,
+  errorId: 'WEB-CLIENT-SERVER-1',
+  arg: [ '\x1B[31m\x1B[3m/pages/investigation.html\x1B[23m\x1B[39m' ],
+  skipHelp: false,
+  filePath: 'C:\\Users\\RAJU GORAI\\AppData\\Roaming\\npm\\node_modules\\zcatalyst-cli\\lib\\docs\\serve\\server\\lib\\web_client\\server'
+}
+[debug] [2026-07-12T12:48:57.337Z] : client server closed
+[info] [2026-07-12T12:48:59.816Z] : [1783860539815]  "GET"  "/app/pages/fir.html"
+[info] [2026-07-12T12:49:03.956Z] : [1783860543956]  "GET"  "/app/pages/fir.html"
+[info] [2026-07-12T12:49:05.352Z] : [1783860545351]  "GET"  "/app/pages/dashboard.html"
+[info] [2026-07-12T12:49:07.458Z] : [1783860547457]  "GET"  "/app/pages/dashboard.html"
+[debug] [2026-07-12T12:51:07.906Z] : 
+[debug] [2026-07-12T12:51:07.907Z] : ----------------------------------------------------------------------
+[debug] [2026-07-12T12:51:07.907Z] : Command:      C:\Program Files\nodejs\node.exe C:\Users\RAJU GORAI\AppData\Roaming\npm\node_modules\zcatalyst-cli\lib\bin\catalyst.js serve
+[debug] [2026-07-12T12:51:07.908Z] : CLI Version:  1.26.2
+[debug] [2026-07-12T12:51:07.908Z] : Platform:     win32
+[debug] [2026-07-12T12:51:07.908Z] : Node Version: v24.18.0
+[debug] [2026-07-12T12:51:07.908Z] : Time:         Sun Jul 12 2026 18:21:07 GMT+0530 (India Standard Time)
+[debug] [2026-07-12T12:51:07.908Z] : ----------------------------------------------------------------------
+[debug] [2026-07-12T12:51:07.908Z] : 
+[debug] [2026-07-12T12:51:08.286Z] : > authorizing via signed-in user option
+[debug] [2026-07-12T12:51:08.287Z] : > command requires scopes: ["ZohoCatalyst.projects.ALL","ZohoCatalyst.apigateway.apis.READ","ZohoCatalyst.apigateway.READ","ZohoCatalyst.segments.ALL","ZohoCatalyst.cache.READ","ZohoCatalyst.cache.CREATE","ZohoCatalyst.cache.DELETE","ZohoCatalyst.projects.ALL","ZohoCatalyst.cron.ALL","ZohoCatalyst.zcql.CREATE","ZohoCatalyst.projects.users.READ","ZohoCatalyst.projects.users.CREATE","ZohoCatalyst.projects.users.DELETE","ZohoCatalyst.projects.users.UPDATE","ZohoCatalyst.authentication.CREATE","ZohoCatalyst.email.CREATE","ZohoCatalyst.tables.ALL","ZohoCatalyst.tables.rows.ALL","ZohoCatalyst.tables.columns.ALL","ZohoCatalyst.tables.bulk.CREATE","ZohoCatalyst.tables.bulk.READ","ZohoCatalyst.folders.ALL","ZohoCatalyst.files.CREATE","ZohoCatalyst.files.READ","ZohoCatalyst.files.DELETE","ZohoCatalyst.functions.ALL","ZohoCatalyst.functions.EXECUTE","ZohoCatalyst.eventlistners.ALL","ZohoCatalyst.eventlisteners.produce","ZohoCatalyst.security.rules.Read","ZohoCatalyst.security.rules.Update","ZohoCatalyst.notifications.mobile","ZohoCatalyst.notifications.web","ZohoCatalyst.search.READ","ZohoCatalyst.mlkit.READ","QuickML.deployment.READ","ZohoCatalyst.pdfshot.execute","ZohoCatalyst.grid.READ","ZohoCatalyst.grid.terminate","ZohoCatalyst.circuits.execution.DELETE","ZohoCatalyst.circuits.execution.READ","ZohoCatalyst.circuits.execute","ZohoCatalyst.appsail.Read","ZohoCatalyst.jobpool.READ","ZohoCatalyst.job.ALL","ZohoCatalyst.nosql.READ","ZohoCatalyst.nosql.rows.ALL"]
+[debug] [2026-07-12T12:51:08.298Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001 
+
+[debug] [2026-07-12T12:51:08.508Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:51:14 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:51:08.513Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001/environment 
+
+[debug] [2026-07-12T12:51:08.583Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:51:14 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:51:08.642Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/get-details 
+Query params: {"feature_name":"runtime"}
+
+[debug] [2026-07-12T12:51:08.694Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:51:14 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:51:08.698Z] : >>>> HTTP REQUEST : GET https://api.catalyst.zoho.in/baas/v1/project/52063000000024001/function 
+Query params: {"type":"basicio,event,cron,applogic,integration,browser_logic,job"}
+
+[debug] [2026-07-12T12:51:08.766Z] : <<<< HTTP RESPONSE : 200
+Response Headers: {"server":"ZGS","date":"Sun, 12 Jul 2026 12:51:14 GMT","content-type":"application/vnd.catalyst.v2+json","transfer-encoding":"chunked","connection":"keep-alive","x-content-type-options":"nosniff","cache-control":"private,no-cache,no-store,max-age=0,must-revalidate","pragma":"no-cache","expires":"Thu, 01 Jan 1970 00:00:00 GMT","x-frame-options":"DENY","strict-transport-security":"max-age=64072000; includeSubDomains; preload"}
+
+[debug] [2026-07-12T12:51:08.770Z] : unknown eol undefined hence skipping check
+[debug] [2026-07-12T12:51:08.770Z] : unknown eol undefined hence skipping check
+[debug] [2026-07-12T12:51:08.778Z] : Node binary for stack node24 is at C:\Program Files\nodejs\node.exe
+[debug] [2026-07-12T12:51:09.086Z] : http port : '4200' is not available. Hence port '4201' will be used instead.
+[debug] [2026-07-12T12:51:09.280Z] : No API Gateway configuration found. Skipping API Gateway rules
+[info] [2026-07-12T12:51:09.283Z] : 
+[info] [2026-07-12T12:51:09.283Z] :  >>>>>>>>>>>>>> Basic I/O <<<<<<<<<<<<< 
+[info] [2026-07-12T12:51:09.284Z] : i analyzeCrimeAI          : http://localhost:3000/server/analyzeCrimeAI/execute
+[info] [2026-07-12T12:51:09.284Z] : i crime_vision_ai_function: http://localhost:3000/server/crime_vision_ai_function/execute
+[info] [2026-07-12T12:51:09.285Z] : 
+[info] [2026-07-12T12:51:09.285Z] : 
+[info] [2026-07-12T12:51:09.285Z] :  >>>>>>>>>>>>> Web Client <<<<<<<<<<<<
+[info] [2026-07-12T12:51:09.286Z] : i client[CrimeVisionAI]: http://localhost:3000/app/
+[info] [2026-07-12T12:51:09.286Z] : 
+[info] [2026-07-12T12:51:09.982Z] : [1783860669981]  "GET"  "/"
+[info] [2026-07-12T12:51:09.994Z] : [1783860669993]  "GET"  "/app/"
+[info] [2026-07-12T12:51:10.033Z] : [1783860670032]  "GET"  "/app/style.css"
+[info] [2026-07-12T12:51:10.230Z] : [1783860670230]  "GET"  "/app/.catalyst%5Creload-script.js"
+[info] [2026-07-12T12:51:10.328Z] : [1783860670327]  "GET"  "/app/script.js"
+[info] [2026-07-12T12:51:10.339Z] : [1783860670338]  "GET"  "/app/components/sidebar.html"
+[info] [2026-07-12T12:51:10.640Z] : [1783860670639]  "GET"  "/app/components/topbar.html"
+[info] [2026-07-12T12:51:10.644Z] : [1783860670643]  "GET"  "/app/pages/dashboard.html"
+[info] [2026-07-12T12:51:10.653Z] : [1783860670653]  "GET"  "/favicon.ico"
+[info] [2026-07-12T12:55:06.052Z] : [1783860906051]  "GET"  "/app/"
+[info] [2026-07-12T12:55:06.065Z] : [1783860906064]  "GET"  "/app/.catalyst%5Creload-script.js"
+[info] [2026-07-12T12:55:06.310Z] : [1783860906310]  "GET"  "/app/style.css"
+[info] [2026-07-12T12:55:06.377Z] : [1783860906377]  "GET"  "/app/script.js"
+[info] [2026-07-12T12:55:06.687Z] : [1783860906687]  "GET"  "/app/components/sidebar.html"
+[info] [2026-07-12T12:55:06.688Z] : [1783860906688]  "GET"  "/app/components/topbar.html"
+[info] [2026-07-12T12:55:06.689Z] : [1783860906689]  "GET"  "/app/pages/dashboard.html"
+[info] [2026-07-12T12:57:31.913Z] : [1783861051913]  "GET"  "/app/pages/fir.html"
+[info] [2026-07-12T12:58:59.714Z] : [1783861139714]  "GET"  "/app/style.css"
+[info] [2026-07-12T13:00:54.392Z] : [1783861254391]  "GET"  "/app/pages/dashboard.html"
+[info] [2026-07-12T13:01:03.113Z] : [1783861263113]  "GET"  "/app/style.css"
+[info] [2026-07-12T13:01:03.466Z] : [1783861263465]  "GET"  "/.well-known/appspecific/com.chrome.devtools.json"

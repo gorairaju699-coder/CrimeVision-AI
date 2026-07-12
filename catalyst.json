@@ -1,9 +1,12 @@
 {
   "functions": {
+    "source": "functions",
     "targets": [
-      "analyzeCrimeAI"
-    ],
-    "ignore": [],
-    "source": "functions"
+      "analyzeCrimeAI",
+      "crime_vision_ai_function"
+    ]
+  },
+  "client": {
+    "source": "client"
   }
 }
