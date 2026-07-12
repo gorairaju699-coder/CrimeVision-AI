@@ -1,0 +1,98 @@
+<h2>📝 Register New FIR</h2>
+
+<div class="fir-form">
+
+    <div class="form-row">
+
+        <div class="input-box">
+            <label>FIR Number</label>
+            <input id="firNumber" type="text" placeholder="Enter FIR Number">
+        </div>
+
+        <div class="input-box">
+            <label>Date</label>
+            <input id="firDate" type="date">
+        </div>
+
+    </div>
+
+    <div class="form-row">
+
+        <div class="input-box">
+            <label>Complainant Name</label>
+           <input id="complainantName" type="text" placeholder="Enter Full Name">
+        </div>
+
+        <div class="input-box">
+            <label>Mobile Number</label>
+            <input id="mobileNumber" type="text" placeholder="Enter Mobile Number">
+        </div>
+
+    </div>
+
+    <div class="form-row">
+
+        <div class="input-box">
+            <label>District</label>
+            <select id="district">
+
+                <option>Bangalore Urban</option>
+                <option>Mysore</option>
+                <option>Hubli</option>
+                <option>Mangalore</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-box">
+            <label>Police Station</label>
+            <input id="policeStation" type="text">
+        </div>
+
+    </div>
+
+    <div class="form-row">
+
+        <div class="input-box">
+            <label>Crime Type</label>
+            <select id="crimeType">
+
+                <option>Theft</option>
+                <option>Robbery</option>
+                <option>Murder</option>
+                <option>Cyber Crime</option>
+                <option>Fraud</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-box">
+            <label>Incident Time</label>
+            <input id="incidentTime" type="datetime-local">
+
+        </div>
+
+    </div>
+
+    <div class="input-box">
+
+        <label>Incident Description</label>
+
+        <textarea id="description" placeholder="Describe the incident..."></textarea>
+    </div>
+
+    <div class="action-buttons">
+
+        <button class="upload-btn">📂 Upload PDF / Image</button>
+
+        <button class="ai-btn">🧠 Analyze with AI</button>
+
+        <button id="saveFirBtn" class="save-btn">
+    💾 Save FIR
+</button>
+
+    </div>
+
+</div>
