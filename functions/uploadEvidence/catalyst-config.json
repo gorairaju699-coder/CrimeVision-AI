@@ -1,0 +1,10 @@
+{
+  "execution": {
+    "main": "index.js"
+  },
+  "deployment": {
+    "stack": "node24",
+    "name": "uploadEvidence",
+    "type": "basicio"
+  }
+}
