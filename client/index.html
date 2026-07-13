@@ -2,33 +2,59 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>CrimeVision AI</title>
 
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-    <div class="app">
+<div class="app">
 
-    <div id="sidebar"></div>
+    <!-- Sidebar -->
+    <aside class="sidebar">
 
+        <div class="logo">
+            <h2>🚔 CrimeVision AI</h2>
+        </div>
+
+        <ul>
+            <li onclick="loadPage('dashboard')">🏠 Dashboard</li>
+            <li onclick="loadPage('fir')">📝 New FIR</li>
+            <li onclick="loadPage('investigation')">🕵 Investigation</li>
+            <li onclick="loadPage('offenders')">👤 Offenders</li>
+            <li onclick="loadPage('map')">📍 Crime Map</li>
+            <li onclick="loadPage('ai')">🧠 AI Intelligence</li>
+            <li onclick="loadPage('reports')">📊 Reports</li>
+            <li onclick="loadPage('settings')">⚙ Settings</li>
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
     <div class="main">
 
-        <div id="topbar"></div>
+        <!-- Topbar -->
+        <header class="topbar">
 
+            <h1>CrimeVision AI</h1>
+
+            <button id="reportBtn">
+                📄 Generate Report
+            </button>
+
+        </header>
+
+        <!-- Dynamic Pages -->
         <div id="content"></div>
 
     </div>
 
 </div>
-    <script src="script.js"></script>
+
+<script src="script.js"></script>
 
 </body>
-
 </html>

@@ -2,6 +2,10 @@
 
 <div class="fir-form">
 
+    <!-- ================= Manual FIR ================= -->
+
+    <h3>📝 Manual FIR Entry</h3>
+
     <div class="form-row">
 
         <div class="input-box">
@@ -20,7 +24,7 @@
 
         <div class="input-box">
             <label>Complainant Name</label>
-           <input id="complainantName" type="text" placeholder="Enter Full Name">
+            <input id="complainantName" type="text" placeholder="Enter Full Name">
         </div>
 
         <div class="input-box">
@@ -33,7 +37,9 @@
     <div class="form-row">
 
         <div class="input-box">
+
             <label>District</label>
+
             <select id="district">
 
                 <option>Bangalore Urban</option>
@@ -46,8 +52,10 @@
         </div>
 
         <div class="input-box">
+
             <label>Police Station</label>
             <input id="policeStation" type="text">
+
         </div>
 
     </div>
@@ -55,7 +63,9 @@
     <div class="form-row">
 
         <div class="input-box">
+
             <label>Crime Type</label>
+
             <select id="crimeType">
 
                 <option>Theft</option>
@@ -69,6 +79,7 @@
         </div>
 
         <div class="input-box">
+
             <label>Incident Time</label>
             <input id="incidentTime" type="datetime-local">
 
@@ -80,18 +91,64 @@
 
         <label>Incident Description</label>
 
-        <textarea id="description" placeholder="Describe the incident..."></textarea>
+        <textarea id="description"
+            placeholder="Describe the incident..."></textarea>
+
+    </div>
+
+    <hr>
+
+    <!-- ================= Smart Upload ================= -->
+
+    <h3>📄 Smart FIR Upload (AI Powered)</h3>
+
+    <p>
+        Upload a scanned FIR, PDF, image or evidence.
+        AI will extract information automatically.
+    </p>
+
+    <div class="input-box">
+
+        <label>Select File</label>
+
+        <input
+            type="file"
+            id="firUpload"
+            accept=".pdf,.jpg,.jpeg,.png,.mp4,.mp3">
+
     </div>
 
     <div class="action-buttons">
 
-        <button class="upload-btn">📂 Upload PDF / Image</button>
+        <button id="uploadFirBtn" class="upload-btn">
+            📂 Upload FIR
+        </button>
 
-        <button class="ai-btn">🧠 Analyze with AI</button>
+        <button id="analyzeBtn" class="ai-btn">
+            🧠 Analyze with AI
+        </button>
 
         <button id="saveFirBtn" class="save-btn">
-    💾 Save FIR
-</button>
+            💾 Save FIR
+        </button>
+
+    </div>
+
+    <!-- ================= AI Result ================= -->
+
+    <div id="aiResult" class="ai-result">
+
+        <h3>🤖 AI Analysis</h3>
+
+        <p><b>Crime Category :</b> <span id="crimeCategory">-</span></p>
+
+        <p><b>Severity :</b> <span id="severity">-</span></p>
+
+        <p><b>Risk Score :</b> <span id="riskScore">-</span></p>
+
+        <p><b>Similar FIR :</b> <span id="similarFir">-</span></p>
+
+        <p><b>Keywords :</b> <span id="keywords">-</span></p>
 
     </div>
 

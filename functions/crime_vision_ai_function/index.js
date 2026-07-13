@@ -9,6 +9,7 @@ module.exports = async (context, basicIO) => {
         const datastore = app.datastore();
 
         const table = datastore.table("52063000000024788");
+        console.log("Incident Time:", basicIO.getArgument("incident_time"));
 
         const row = {
             fir_number: basicIO.getArgument("fir_number"),
@@ -18,7 +19,7 @@ module.exports = async (context, basicIO) => {
             district: basicIO.getArgument("district"),
             police_station: basicIO.getArgument("police_station"),
             crime_type: basicIO.getArgument("crime_type"),
-            incident_time: basicIO.getArgument("incident_time"),
+           incident_time: basicIO.getArgument("incident_time").replace("T", " ") + ":00",
             description: basicIO.getArgument("description")
         };
 

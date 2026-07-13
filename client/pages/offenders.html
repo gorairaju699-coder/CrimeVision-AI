@@ -1,0 +1,100 @@
+<h2>👤 Offenders Management</h2>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Total Offenders</h3>
+        <p id="totalOffenders">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Repeat Offenders</h3>
+        <p id="repeatOffenders">0</p>
+    </div>
+
+    <div class="card">
+        <h3>High Risk</h3>
+        <p id="highRiskOffenders">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Gang Members</h3>
+        <p id="gangMembers">0</p>
+    </div>
+
+</div>
+
+<br>
+
+<div class="fir-form">
+
+    <h3>➕ Register Offender</h3>
+
+    <div class="form-row">
+
+        <div class="input-box">
+            <label>Name</label>
+            <input id="offenderName" type="text">
+        </div>
+
+        <div class="input-box">
+            <label>Mobile Number</label>
+            <input id="offenderMobile" type="text">
+        </div>
+
+    </div>
+
+    <div class="form-row">
+
+        <div class="input-box">
+            <label>Address</label>
+            <input id="offenderAddress" type="text">
+        </div>
+
+        <div class="input-box">
+            <label>Risk Level</label>
+
+            <select id="riskLevel">
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+
+        </div>
+
+    </div>
+
+    <button id="saveOffenderBtn" class="save-btn">
+        💾 Save Offender
+    </button>
+
+</div>
+
+<br>
+
+<div class="fir-form">
+
+    <h3>📋 Registered Offenders</h3>
+
+    <table width="100%">
+
+        <thead>
+
+            <tr>
+
+                <th>Name</th>
+                <th>Mobile</th>
+                <th>Risk</th>
+                <th>Action</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="offendersTable">
+
+        </tbody>
+
+    </table>
+
+</div>

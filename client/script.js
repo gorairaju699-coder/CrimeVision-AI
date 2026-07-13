@@ -1,16 +1,36 @@
-// Load Sidebar
-fetch("components/sidebar.html")
-.then(res => res.text())
-.then(data => {
-    document.getElementById("sidebar").innerHTML = data;
-});
+// Dashboard Stats
+async function loadDashboardStats() {
 
-// Load Topbar
-fetch("components/topbar.html")
-.then(res => res.text())
-.then(data => {
-    document.getElementById("topbar").innerHTML = data;
-});
+    try {
+
+        const response = await fetch(
+            "https://crimevision-ai-60077520197.development.catalystserverless.in/server/dashboardStats/execute"
+        );
+
+        const result = await response.json();
+        const data = JSON.parse(result.output);
+
+        if (data.success) {
+
+            const totalFirElement = document.getElementById("totalFIR");
+
+            if (totalFirElement) {
+                totalFirElement.innerText = data.totalFIR;
+            }
+
+        } else {
+
+            console.log(data.message);
+
+        }
+
+    } catch (error) {
+
+        console.log("Dashboard Error:", error);
+
+    }
+
+}
 
 // Load Pages
 function loadPage(page){
@@ -21,7 +41,12 @@ function loadPage(page){
 
         document.getElementById("content").innerHTML = data;
 
-        // FIR Page
+        // Dashboard
+        if(page === "dashboard"){
+            loadDashboardStats();
+        }
+
+        // FIR
         if(page === "fir"){
 
             const saveBtn = document.getElementById("saveFirBtn");
@@ -44,8 +69,6 @@ function loadPage(page){
 
                     };
 
-                    console.log(firData);
-
                     fetch("http://localhost:3000/server/crime_vision_ai_function/execute", {
 
                         method: "POST",
@@ -60,15 +83,27 @@ function loadPage(page){
                     .then(res => res.json())
                     .then(result => {
 
-                        console.log(result);
+                        console.log("SERVER RESPONSE:", result);
 
-                        alert("FIR Saved Successfully!");
+                        if(result.output){
+
+                            const response = JSON.parse(result.output);
+                            alert(response.message);
+
+                        }else if(result.success){
+
+                            alert(result.message);
+
+                        }else{
+
+                            alert("FIR Saved Successfully");
+
+                        }
 
                     })
                     .catch(err => {
 
                         console.log(err);
-
                         alert("Error Saving FIR");
 
                     });

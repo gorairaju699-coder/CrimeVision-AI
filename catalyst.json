@@ -3,8 +3,10 @@
     "source": "functions",
     "targets": [
       "analyzeCrimeAI",
-      "crime_vision_ai_function"
-    ]
+      "crime_vision_ai_function",
+      "dashboardStats"
+    ],
+    "ignore": []
   },
   "client": {
     "source": "client"
